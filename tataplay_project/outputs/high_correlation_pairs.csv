@@ -1,0 +1,6 @@
+Feature 1,Feature 2,Correlation
+hours_watched_per_week,hd_hours_per_week,0.9788028063238214
+hours_watched_per_week,sports_hours_per_week,0.9469007133701175
+hours_watched_per_week,channels_watched,0.9378396051698825
+hd_hours_per_week,sports_hours_per_week,0.9266893059580038
+hd_hours_per_week,channels_watched,0.9208447778701107
